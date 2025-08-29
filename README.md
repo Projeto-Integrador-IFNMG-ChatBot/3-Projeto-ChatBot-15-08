@@ -2,6 +2,7 @@
 
 Este projeto implementa um sistema RAG para demonstrar como diferentes modelos de embeddings afetam a capacidade de um LLM (Large Language Model) de responder a perguntas com base em documentos externos. O código compara a performance de quatro modelos distintos na tarefa de recuperação de contexto para uma série de perguntas pré-definidas.
 
+
 ## 🚀 Tecnologias e Ferramentas
 
 - **Python**: Linguagem principal.
