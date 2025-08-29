@@ -32,3 +32,6 @@ Este projeto implementa um sistema RAG para demonstrar como diferentes modelos d
 ## 📋 Resultados Finais
 
 O notebook `Etapa_7_RAG.ipynb` e o script `etapa_7_rag.py` são responsáveis por essa avaliação, e o resultado final é uma tabela que permite comparar qual modelo de embedding foi mais eficaz em recuperar o contexto correto para cada pergunta, impactando diretamente a qualidade da resposta do LLM.
+
+link codigo: https://colab.research.google.com/drive/18cY61T7MYsoA42lS2a0l0EZwBBOjOmKW?usp=sharing%20/%20
+link analise codigo: https://colab.research.google.com/drive/1PattfsfM1MirBVetOnyro6HW0S1Dm-am?usp=sharing
